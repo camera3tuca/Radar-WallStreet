@@ -1,0 +1,6 @@
+{
+  "name": "Radar Wall Street — ScienceBit Computer",
+  "description": "Real-time US stock market monitor (NYSE & NASDAQ), custom price-target triggers, Web Push notifications, and personalized WhatsApp alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

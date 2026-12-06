@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "app": {
+      "architect": {
+        "build": {
+          "options": {
+            "outputPath": "dist",
+            "outputMode": "server"
+          }
+        }
+      }
+    }
+  }
+}
